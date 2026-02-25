@@ -1,0 +1,25 @@
+{
+  "name": "bharatai-chat-app",
+  "version": "1.0.0",
+  "description": "Production-ready AI chat web app using Node.js, Express, Axios, and vanilla JS with APIFree gpt-4o-mini.",
+  "main": "server.js",
+  "scripts": {
+    "start": "set NODE_ENV=production && node server.js",
+    "dev": "set NODE_ENV=development && node server.js"
+  },
+  "keywords": [
+    "ai",
+    "chat",
+    "express",
+    "apifree",
+    "gpt-4o-mini"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
+ 
